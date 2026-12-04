@@ -22,6 +22,7 @@ git clone -b ccr-77cd2602-bgjf5z https://github.com/eladpipi-sketch/Linux-kernel
 | `day02/` | 2 | memory: `address_space.cpp`, `alloc.cpp`, `rss.cpp`, `count_lines.cpp` |
 | `day03/` | 3 | threads, locks, signals: `threads.cpp`, `race.cpp`, `signals.cpp`, `deadlock.cpp` |
 | `day04/` | 4 | files and I/O: `fd.cpp`, `writes.cpp`, `epoll_stdin.cpp` |
+| `day05/` | 5 | `myinit.cpp`: a PID 1 in C++ that adopts and reaps orphans; `make` adds it to the VM's initramfs (boot with `rdinit=/myinit`) |
 | `day06/` | 6 | `hello.c` (a module with a parameter), `crash.c` (a NULL dereference, to read an oops), `list.c` (`kmalloc`, `list_head`, `container_of`) |
 | `day07/` | 7 | `getppid_test.cpp`, `syscall_test.cpp`, `hello-syscall.diff` (adds system call 473) |
 | `day08/` | 8 | `tasks.c` (walks every `task_struct`), `worker.c` (a kernel thread) |

@@ -25,6 +25,8 @@ day04/fd
 day04/writes
 day04/epoll_stdin
 day04/solution/tinysh
+day05/myinit
+day05/solution/myinit
 day07/getppid_test
 day07/syscall_test
 day09/pagemap_test
