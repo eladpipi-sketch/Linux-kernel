@@ -7,7 +7,9 @@ Days 19–22 add timers and workqueues, containers, a device-tree driver on an
 emulated arm64 board, and eBPF. Every program, module and exercise solution here
 was built and run on Linux 7.3, GCC 13.3 and QEMU 8.2.2 on Ubuntu 24.04 (Day 22
 on the test machine's own kernel). The course itself is
-`Linux_Internals_in_22_Days.pdf`.
+`Linux_Internals_in_22_Days.pdf`. `Inside_Linux_One_Weekend_at_a_Time.pdf` is the
+same labs as a book for thirteen weekends: a chapter to read each Saturday, the
+labs on Sunday, and a review of the course with answers at the back.
 
 Clone it as `~/os/lab`; the scripts expect that path:
 
@@ -44,7 +46,9 @@ git clone -b ccr-77cd2602-bgjf5z https://github.com/eladpipi-sketch/Linux-kernel
 
 Every day has an exercise; `dayNN/solution/` holds a tested answer. Most are a
 small change to that day's code, so `diff dayNN/x.c dayNN/solution/x.c` shows it.
-Day 5's exercise needs no code, and Day 7's is a script of tracefs commands.
+Day 5's exercise in the course needs no code; the weekend book's Lab 5 adds
+`myinit.cpp` and an exercise for it, answered in `day05/solution/`. Day 7's
+exercise is a script of tracefs commands.
 
 `make` in a day's folder builds what's there. In Days 1–4 that's ordinary C++
 programs for your machine. From Day 6 on it builds kernel modules against
